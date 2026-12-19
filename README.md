@@ -3,7 +3,7 @@
 **Production Reference Architecture for Enterprise Agentic ERP (Order-to-Cash)**  
 *Python MCP Server · Semantic ERP Ontology · SQL Performance & Idempotency Guards · Dual-Stack Agents (OpenAI Agents SDK & Google ADK) · Enterprise Eval Suite*
 
-[![CI](https://github.com/ajay4may/agentic-erp-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/ajay4may/agentic-erp-harness/actions/workflows/ci.yml)
+[![CI](https://github.com/ajaysingh-aierp/agentic-erp-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/ajaysingh-aierp/agentic-erp-harness/actions/workflows/ci.yml)
 ![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-blue)
 ![Protocol: MCP](https://img.shields.io/badge/protocol-MCP-purple)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
@@ -60,7 +60,7 @@ Companion to my LinkedIn article **[AI Engineering Lingo](https://www.linkedin.c
 
 ```bash
 # Clone the repo
-git clone https://github.com/ajay4may/agentic-erp-harness.git
+git clone https://github.com/ajaysingh-aierp/agentic-erp-harness.git
 cd agentic-erp-harness
 
 # Option A: Standard Python 3.12+ (zero external deps needed for core tests & deterministic evals)
@@ -131,6 +131,6 @@ agentic-erp-harness/
 ## Author
 
 **Ajay Kumar Singh** — Principal Forward Deployed Engineer & AI Systems Architect (New York, NY)  
-[LinkedIn](https://www.linkedin.com/in/dax123/) · [GitHub](https://github.com/ajay4may) · [AI Engineering Lingo](https://www.linkedin.com/pulse/ai-engineering-lingo-ajay-kumar-singh-ghlce/)
+[LinkedIn](https://www.linkedin.com/in/dax123/) · [GitHub](https://github.com/ajaysingh-aierp) · [AI Engineering Lingo](https://www.linkedin.com/pulse/ai-engineering-lingo-ajay-kumar-singh-ghlce/)
 
 *All schemas, customer names, SKUs, and test purchase orders in this repository are 100% synthetic.*
